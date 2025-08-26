@@ -1,5 +1,5 @@
 # Cyber-Hygiene-Self-Assessment-Tool
-# Cyber Hygiene Self-Assessment Tool
+
 
 ## Purpose
 To provide small businesses with an easy-to-use self-assessment tool for evaluating cybersecurity hygiene and identifying potential vulnerabilities.
